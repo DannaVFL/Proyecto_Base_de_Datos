@@ -7,6 +7,7 @@ Cada integrante cuenta con una carpeta independiente que contiene sus códigos f
 ## Integrantes
 
 - Adriano Sotelo
+- Lady García
 - Andrés García
 - Danna Flores
-- Frank Alvaro Cruz Urquizo
+- Alvaro Cruz 
