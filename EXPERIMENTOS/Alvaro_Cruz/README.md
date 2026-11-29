@@ -48,10 +48,18 @@ Evaluar el comportamiento del procesamiento de Apache Spark frente a diferentes 
 | 50 000 | 0.3315 | 0.3098 | 0.3835 |
 | 100 000 | 0.3016 | 0.2871 | 0.3223 |
 
-### Evidencia de ejecución
+### Evidencias de ejecución
+
+**Experimento BI**
+
+[Ver captura de resultados en Databricks](Evidencias/E07_Resultados_BI.png)
+
+**Experimento Big Data**
 
 [Ver captura de resultados en Databricks](Evidencias/E08_Resultados_BigData.png)
 
 ### Archivos del experimento
 - `Experimento_Big_Data.py`: código fuente del experimento.
 - `Evidencias/E08_Resultados_BigData.png`: resultados de la ejecución y mediciones individuales.
+- [Experimento_BI.py](Experimento_BI.py): código fuente de validación de indicadores BI.
+- [E07_Resultados_BI.png](Evidencias/E07_Resultados_BI.png): evidencia de ejecución y validación de indicadores.
