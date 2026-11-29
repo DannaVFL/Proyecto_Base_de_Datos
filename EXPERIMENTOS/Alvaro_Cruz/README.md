@@ -1,4 +1,4 @@
-# Experimentación individual - Álvaro Cruz
+# Experimentación individual - Alvaro Cruz
 
 Responsable: Frank Alvaro Cruz Urquizo
 
